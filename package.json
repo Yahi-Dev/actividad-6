@@ -1,0 +1,22 @@
+{
+  "name": "sistema-bancario-pruebas",
+  "version": "1.0.0",
+  "description": "Proyecto de pruebas unitarias para sistema bancario simple",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["testing", "jest", "sqa", "pruebas-unitarias"],
+  "author": "Yahinniel Torres",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": ["/node_modules/"],
+    "testMatch": ["**/__tests__/**/*.test.js"]
+  }
+}
